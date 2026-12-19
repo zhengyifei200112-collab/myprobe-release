@@ -1,0 +1,63 @@
+MyProbe v2 — Proprietary Software License
+Copyright (c) 2026 Zyforge. All rights reserved.
+
+This software ("Software") — including its compiled binaries, web assets,
+installer scripts, documentation, and visual design — is proprietary and
+confidential intellectual property of Zyforge.
+
+1. Permitted Use (Personal, Non-Commercial Only)
+   You are granted a limited, non-exclusive, non-transferable, revocable
+   license to download, install, and run official precompiled releases of
+   the Software strictly for your own personal, non-commercial, self-hosted
+   monitoring purposes.
+
+2. Restrictions
+   Unless expressly authorized in writing by Zyforge, you may NOT:
+   (a) Copy, redistribute, mirror, republish, sell, rent, lease, sublicense,
+       or offer the Software (in whole or in part) as a commercial or hosted
+       SaaS/monitoring service;
+   (b) Modify, adapt, translate, or create derivative works based on the
+       Software;
+   (c) Reverse engineer, decompile, disassemble, or otherwise attempt to
+       extract source code, internal protocols, or proprietary assets from
+       the Software, except to the extent expressly permitted by applicable
+       mandatory law;
+   (d) Remove, obscure, or alter any copyright, trademark, license, or
+       third-party attribution notice included with the Software.
+
+3. Ownership
+   All right, title, and interest in and to the Software remain exclusively
+   with Zyforge. No rights are granted other than those expressly stated
+   in this License.
+
+4. Third-Party Open-Source Components
+   The Software incorporates third-party open-source libraries that remain
+   licensed under their respective licenses. See THIRD_PARTY_NOTICES.md for
+   full attribution and license details.
+
+5. Disclaimer of Warranty & Limitation of Liability
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+   ZYFORGE BE LIABLE FOR ANY CLAIM, DAMAGES, DATA LOSS, SERVICE OUTAGE, OR
+   OTHER LIABILITY ARISING FROM THE USE OF OR INABILITY TO USE THE SOFTWARE.
+
+6. Termination
+   This license terminates automatically without notice if you breach any
+   of its terms, upon which you must destroy all copies of the Software in
+   your possession.
+
+7. Contact & Commercial Licensing
+   For commercial licensing, redistribution requests, or permission
+   inquiries, please open an inquiry via the official distribution channel.
+
+------------------------------------------------------------------------
+
+中文参考摘要（如有歧义，以英文正本为准）：
+
+版权所有 (c) 2026 Zyforge。保留所有权利。
+- 允许：个人出于非商业目的，自托管下载、安装并运行官方预编译版本。
+- 禁止：未经 Zyforge 书面许可，进行商业使用/收费托管、修改、反编译、
+  逆向工程、二次打包分发或移除版权与第三方开源组件声明。
+- 免责声明：本软件按“现状”提供，不附带任何明示或默示担保，作者不对使用
+  过程中可能产生的任何数据丢失、停机或间接损失承担责任。

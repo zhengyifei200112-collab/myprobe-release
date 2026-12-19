@@ -117,6 +117,7 @@ EnvironmentFile=${ENV_FILE}
 ExecStart=${INSTALL_DIR}/myprobe-server
 Restart=always
 RestartSec=5
+MemoryMax=256M
 NoNewPrivileges=true
 
 [Install]

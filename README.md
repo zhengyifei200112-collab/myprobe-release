@@ -5,7 +5,7 @@
 **轻量、克制、零依赖的自托管 VPS 与服务监控探针**
 
 <p>
-  <img src="https://img.shields.io/badge/Release-v2.0.1-007aff?style=flat-square" alt="Release v2.0.1" />
+  <img src="https://img.shields.io/badge/Release-v2.0.3-007aff?style=flat-square" alt="Release v2.0.1" />
   <img src="https://img.shields.io/badge/Platform-Linux%20amd64%2Farm64%20%7C%20Windows-10b981?style=flat-square" alt="Platforms" />
   <img src="https://img.shields.io/badge/Database-SQLite%20WAL%20Zero--Dep-6366f1?style=flat-square" alt="SQLite WAL" />
   <img src="https://img.shields.io/badge/License-Proprietary%20%C2%A9%20Zyforge-18181b?style=flat-square" alt="Proprietary License" />
